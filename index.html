@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#c2dafa">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob:; style-src 'unsafe-inline'; connect-src 'self'; img-src blob: data:; media-src blob:; font-src blob:; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <link rel="icon" href="data:,">
+  <title>A letter for you</title>
+  <style id="wrap">
+    body{margin:0;color:#233855;background:linear-gradient(154deg,#c8dff6,#fff9ee 63%,#f5dcd1);font:16px system-ui,sans-serif}
+    main{box-sizing:border-box;min-height:100vh;min-height:100dvh;display:grid;align-content:center;justify-items:center;padding:2rem;text-align:center}
+    svg{width:8rem;filter:drop-shadow(0 9px 9px #713b2828);transform:rotate(-6deg);margin-bottom:1.5rem}
+    h1{font:normal clamp(32px,8vw,46px)/1.09 Georgia,serif;letter-spacing:-.04em;margin:.6rem 0}
+    p{max-width:32ch;line-height:1.6;margin:.6rem auto;text-wrap:balance;color:#495970}
+    button{cursor:pointer;min-height:48px;color:#fff8e9;background:#193251;font:inherit;padding:.8rem 1.6rem;border:0;border-radius:40px}
+    @media(prefers-reduced-motion:no-preference){main.busy svg{animation:bob 2s infinite alternate ease-in-out}@keyframes bob{to{transform:translateY(-7px) rotate(2deg)}}}
+  </style>
+</head>
+<body>
+  <main id="invitation" role="status">
+    <svg viewBox="0 0 160 120" aria-hidden="true">
+      <rect x="6" y="12" width="148" height="97" rx="6" fill="#fff8e7" stroke="#c49866"/>
+      <path d="M8 107L80 51L152 107M7 14L80 73L153 14" fill="none" stroke="#c49866"/>
+      <path d="M7 14Q10 12 15 12H145Q150 12 153 14L80 73Z" fill="#fffdf6" stroke="#c49866"/>
+      <circle cx="80" cy="68" r="19" stroke="#913947" fill="#af4753"/>
+      <path d="M80 78C54 60 77 54 80 64C83 54 106 60 80 78Z" fill="#ffe7bd"/>
+    </svg>
+    <h1>A private letter</h1>
+    <p>Open the complete invitation link or scan the original QR code.</p>
+    <noscript>Turn on JavaScript to open this invitation.</noscript>
+    <button type="button" hidden>Try again</button>
+  </main>
+  <script src="open.js" data-book="letter.bin?v=89e4121e59a25d14"></script>
+</body>
+</html>
