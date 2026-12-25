@@ -10,17 +10,22 @@
   <link rel="icon" href="data:,">
   <title>A letter for you</title>
   <style id="wrap">
-    body{margin:0;color:#233855;background:linear-gradient(154deg,#c8dff6,#fff9ee 63%,#f5dcd1);font:16px system-ui,sans-serif}
-    main{box-sizing:border-box;min-height:100vh;min-height:100dvh;display:grid;align-content:center;justify-items:center;padding:2rem;text-align:center}
-    svg{width:8rem;filter:drop-shadow(0 9px 9px #713b2828);transform:rotate(-6deg);margin-bottom:1.5rem}
-    h1{font:normal clamp(32px,8vw,46px)/1.09 Georgia,serif;letter-spacing:-.04em;margin:.6rem 0}
-    p{max-width:32ch;line-height:1.6;margin:.6rem auto;text-wrap:balance;color:#495970}
-    button{cursor:pointer;min-height:48px;color:#fff8e9;background:#193251;font:inherit;padding:.8rem 1.6rem;border:0;border-radius:40px}
-    @media(prefers-reduced-motion:no-preference){main.busy svg{animation:bob 2s infinite alternate ease-in-out}@keyframes bob{to{transform:translateY(-7px) rotate(2deg)}}}
+    body{margin:0}
+    #invitation{position:fixed;inset:0;z-index:1000;box-sizing:border-box;overflow:auto;display:grid;align-content:center;align-content:safe center;justify-items:center;padding:1.6rem;text-align:center;color:#233855;background:radial-gradient(ellipse at 65% 25%,#eff8ff98,transparent 56%),linear-gradient(154deg,#c2dafa,#fff9ee 63%,#f5dcd1);font:16px system-ui,sans-serif}
+    #invitation svg{width:clamp(78px,18dvh,140px);height:auto;stroke:none;filter:drop-shadow(0 9px 9px #713b2828);transform:rotate(-6deg);margin-bottom:1.2rem}
+    #invitation h1{font:normal clamp(32px,8vw,46px)/1.09 Georgia,serif;letter-spacing:-.04em;margin:.6rem 0;animation:none}
+    #invitation p{max-width:32ch;line-height:1.6;margin:.6rem auto;text-wrap:balance;color:#495970}
+    #invitation button{cursor:pointer;min-height:48px;color:#fff8e9;background:#193251;font:inherit;padding:.8rem 1.6rem;border:0;border-radius:40px}
+    #invitation progress{width:min(15rem,75vw);height:5px;border:none;border-radius:6px;background:#203d5c1c;appearance:none;overflow:hidden;margin-top:1rem;accent-color:#895537}
+    #invitation progress::-webkit-progress-bar{background:transparent}
+    #invitation progress::-webkit-progress-value{background:linear-gradient(90deg,#93613e,#c6876c);border-radius:6px}
+    #invitation progress::-moz-progress-bar{background:#895537}
+    #invitation:not(.busy) progress{display:none}
+    @media(prefers-reduced-motion:no-preference){#invitation.busy svg{animation:bob 2s infinite alternate ease-in-out}@keyframes bob{to{transform:translateY(-7px) rotate(2deg)}}}
   </style>
 </head>
 <body>
-  <main id="invitation" role="status">
+  <section id="invitation" role="status">
     <svg viewBox="0 0 160 120" aria-hidden="true">
       <rect x="6" y="12" width="148" height="97" rx="6" fill="#fff8e7" stroke="#c49866"/>
       <path d="M8 107L80 51L152 107M7 14L80 73L153 14" fill="none" stroke="#c49866"/>
@@ -30,9 +35,10 @@
     </svg>
     <h1>A private letter</h1>
     <p>Open the complete invitation link or scan the original QR code.</p>
+    <progress max="1" aria-label="Opening your letter"></progress>
     <noscript>Turn on JavaScript to open this invitation.</noscript>
     <button type="button" hidden>Try again</button>
-  </main>
-  <script src="open.js" data-book="letter.bin?v=ce37b5f3e6c95e50"></script>
+  </section>
+  <script src="open.js?v=18ceb98d721cc627" data-book="letter.bin?v=18ceb98d721cc627" data-bytes="5406409"></script>
 </body>
 </html>
